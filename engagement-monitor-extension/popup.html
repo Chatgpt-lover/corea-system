@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Corea</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #070b12;
+        --panel: #111a28;
+        --line: rgba(255, 255, 255, 0.08);
+        --accent: #3d9b78;
+        --accent-hover: #4bb890;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        width: 300px;
+        font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        padding: 18px 16px;
+      }
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 8px;
+      }
+      .brand-logo {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+        filter: drop-shadow(0 0 10px rgba(94, 234, 212, 0.45));
+      }
+      h1 {
+        font-size: 18px;
+        font-weight: 750;
+        margin: 0;
+        letter-spacing: -0.02em;
+        text-transform: lowercase;
+      }
+      p {
+        margin: 0 0 16px;
+        font-size: 12px;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      button.primary {
+        width: 100%;
+        border: 0;
+        border-radius: 9px;
+        padding: 10px 14px;
+        background: linear-gradient(135deg, #3d9b78 0%, #166534 100%);
+        color: #ffffff;
+        font-weight: 650;
+        font-size: 13px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        box-shadow: 0 4px 14px rgba(61, 155, 120, 0.3);
+        transition: all 0.2s;
+      }
+      button.primary:hover {
+        filter: brightness(1.1);
+        transform: translateY(-1px);
+      }
+      button.secondary {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 8px 12px;
+        background: var(--panel);
+        color: var(--muted);
+        font-weight: 550;
+        font-size: 12px;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      button.secondary:hover {
+        background: #182335;
+        color: var(--text);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="brand-row">
+      <img src="icons/icon48.png" class="brand-logo" alt="Corea Logo" />
+      <h1>corea</h1>
+    </div>
+    <p>Client-side behavioral observation and engagement tracking.</p>
+    <div class="actions">
+      <button id="openAdminPanel" class="primary" type="button" style="background: linear-gradient(135deg, #6366f1 0%, #4338ca 100%); box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);">
+        Open Teacher Admin Panel 📊
+      </button>
+      <button id="openEntrance" class="secondary" type="button">Launch Corea Entrance →</button>
+      <button id="openMonitorDirect" class="secondary" type="button">Open Student Monitor Directly</button>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

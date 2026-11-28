@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corea — Attention & Engagement Telemetry</title>
+    <link rel="stylesheet" href="css/entrance.css" />
+  </head>
+  <body>
+    <!-- Background Interactive WebGL 3D Orb (React Bits Style) -->
+    <canvas id="orbCanvas" class="orb-canvas" aria-hidden="true"></canvas>
+    <div class="grid-overlay"></div>
+
+    <main class="entrance-wrapper">
+      <!-- 1. Prominent Title: Corea with Butterfly Logo -->
+      <div class="title-container">
+        <img src="icons/logo.png" class="brand-butterfly" alt="Corea Butterfly" />
+        <h1 class="brand-title">Corea</h1>
+        <div class="title-glow-bar" aria-hidden="true"></div>
+      </div>
+
+      <!-- 2. Description Box: Description of the Website -->
+      <section class="description-card">
+        <div class="badge-tag">
+          <span class="pulse-dot"></span>
+          Privacy-First Behavioral Intelligence
+        </div>
+        <h2 class="description-heading">Intelligent Engagement & Attention Telemetry</h2>
+        <p class="description-body">
+          <strong>Corea</strong> is an in-browser behavioral telemetry system designed to monitor observable attention patterns in real-time. By tracking head pose orientation, yaw/pitch angles, gaze focus, and signs of fatigue or distraction via local webcam inference, Corea provides actionable engagement insights with <strong>100% privacy and zero video transmission</strong>.
+        </p>
+        <div class="feature-pills">
+          <span class="pill">🔒 100% In-Browser ML</span>
+          <span class="pill">⚡ 60 FPS Low-Latency</span>
+          <span class="pill">📊 Real-Time Analytics</span>
+        </div>
+      </section>
+
+      <!-- 3. Proceed Button: Button to proceed in monitor tracking -->
+      <div class="action-container">
+        <a href="monitor.html" class="proceed-btn launch-monitor-btn">
+          <span>Proceed to Monitor Tracking</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Footer disclaimer -->
+      <footer class="entrance-footer">
+        <span>Observable physical behaviors only • Not a medical diagnostic tool</span>
+      </footer>
+    </main>
+
+    <!-- Interactive Orb Controller & Navigation -->
+    <script type="module" src="src/entrance.js"></script>
+  </body>
+</html>

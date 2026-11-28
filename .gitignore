@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+engagement_monitor.db
+
+# Misc
+.DS_Store
+*.log
+.claude/
+node_modules/
+.vscode/
+.idea/

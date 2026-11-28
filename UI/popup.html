@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Engagement Monitor</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        width: 280px;
+        font: 13px/1.4 "Segoe UI", system-ui, sans-serif;
+        background: #101820;
+        color: #e7eef6;
+        padding: 14px;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 6px;
+      }
+      p {
+        margin: 0 0 12px;
+        color: #9bb0c3;
+      }
+      button {
+        width: 100%;
+        border: 0;
+        border-radius: 8px;
+        padding: 9px 12px;
+        background: #3d9b78;
+        color: #04140e;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #48b089;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Engagement Monitor</h1>
+    <p>Opens a full-page webcam monitor. Not a diagnostic tool.</p>
+    <button id="open" type="button">Open monitor</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

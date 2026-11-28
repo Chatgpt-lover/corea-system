@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Corea",
+  "version": "1.0.0",
+  "description": "Corea: Privacy-first behavioral telemetry and attention monitor (observable behaviors only — not a diagnostic tool).",
+  "action": {
+    "default_title": "Corea",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "https://classroom.google.com/*",
+    "https://meet.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://classroom.google.com/*",
+        "https://meet.google.com/*"
+      ],
+      "js": ["src/classroom_bridge.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  }
+}
